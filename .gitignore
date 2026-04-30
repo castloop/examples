@@ -1,0 +1,30 @@
+# Unity
+*/[Ll]ibrary/
+*/[Tt]emp/
+*/[Oo]bj/
+*/[Bb]uild/
+*/[Ll]ogs/
+*/[Uu]serSettings/
+
+# Unreal
+*/Binaries/
+*/Build/
+*/Intermediate/
+*/Saved/
+*/DerivedDataCache/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local models
+*.gguf
